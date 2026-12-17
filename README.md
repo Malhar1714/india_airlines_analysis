@@ -3,7 +3,7 @@
 
 An interactive Power BI dashboard that compares five Indian airlines on passenger traffic, customer ratings, profit, flight duration, fuel use and CO₂ emissions.
 
-![Dashboard preview](images/dashboard-preview.png)
+![Dashboard preview](https://github.com/Malhar1714/india_airlines_analysis/blob/main/Dashboard.png)
 
 ## Why I built this
 
